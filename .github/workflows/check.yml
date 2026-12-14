@@ -1,4 +1,4 @@
-# fs-release caller (pinned): checks the data package.
+# fs-tool-release caller (pinned): checks the data package.
 name: check
 on:
   push:
@@ -9,6 +9,6 @@ permissions:
 
 jobs:
   check:
-    uses: FreeSynergy-Net/fs-release/.github/workflows/check.yml@abba487203151a32d186c2295720991d52876b5b
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/check.yml@e701f1c18eb55c68d5448cda6a2c41e3fbd703da
     with:
       blueprint: warn
