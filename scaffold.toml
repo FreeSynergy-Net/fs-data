@@ -12,7 +12,7 @@ categories = ["Office", "Database"]
 summary = { en = "Tables of your own kinds", de = "Tabellen eigener Arten" }
 description = { en = "Show the records of a kind as a table, change a value in its cell and add a row.", de = "Die Datensätze einer Art als Tabelle zeigen, einen Wert in seiner Zelle ändern und eine Zeile hinzufügen." }
 
-# Art 1: the module table owns the person-defined kinds and their records (branch unreviewed/t1-table-kind, rev 2b4cba56).
+# Art 1: the module table owns the person-defined kinds and their records (landed main of fs-module-table; until then branch unreviewed/t1-table-kind, rev 2ead5da).
 # Its sample kind "Books" (catalog/sample.toml) is the sample data of this program: defined once there, never copied here.
 [[module]]
 name = "table"

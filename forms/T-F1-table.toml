@@ -1,6 +1,6 @@
-# forms description of the frontend "data-table": the records of ONE kind as an editable table (rows@1.0.0, scope kind); a cell edit saves through record.edit, "New row" adds a record.
+# forms description of the frontend "data-table": the records of ONE kind as an editable table (rows@1.0.0, scope kind); a cell edit saves through table.record.edit, "New row" adds a record.
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-writers/forms/D-F1-list.toml (slice T1 of CUT-table-data).
-# Commands are the keys of the module table: record.list, record.add, record.edit, record.get. Words are text objects in texts/ (en, de).
+# Commands are the keys of the module table: table.record.list, table.record.add, table.record.edit, table.record.get. Words are text objects in texts/ (en, de).
 # UNVERIFIED against the real block catalog (not run yet): block "table-edit" (fs-components-fields table_edit) and its events CellEdited / RowAddRequested: cards in CHECKLIST.md.
 schema = 4
 kind = "frontend"
@@ -35,7 +35,7 @@ elem = "menu:1.0"
 kind = "command"
 label = "menu-new-row"
 source = 1
-command = "record.add"
+command = "table.record.add"
 key = "ctrl+n"
 
 [[menu]]
@@ -72,7 +72,7 @@ elem = "action:cell-edit"
 at = "block:table/main"
 trigger = "cell-edited"
 source = 1
-command = "record.edit"
+command = "table.record.edit"
 
 # The add-row line (event RowAddRequested) adds a record; the module fills defaults.
 [[action]]
@@ -80,7 +80,7 @@ elem = "action:row-add"
 at = "block:table/main"
 trigger = "row-add-requested"
 source = 1
-command = "record.add"
+command = "table.record.add"
 
 [[view]]
 elem = "view:table"
