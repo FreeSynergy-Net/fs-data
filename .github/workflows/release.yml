@@ -1,0 +1,22 @@
+# Release of the data package fs-data on a version tag (fs-release caller, pinned): ONE noarch RPM `fs-data` (kind data, built from scaffold.toml) and one Windows MSI.
+# No binary, no Cargo package: the program is data (forms/, texts/) plus the modules named in scaffold.toml.
+name: release
+on:
+  push: { tags: ["v*"] }
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+  packages: write
+jobs:
+  release:
+    uses: FreeSynergy-Net/fs-release/.github/workflows/release.yml@abba487203151a32d186c2295720991d52876b5b
+    with:
+      kind: data
+      name: fs-data
+      binaries: ""
+      macos: false
+      windows-targets: "x86_64"
+    secrets:
+      GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+      GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
