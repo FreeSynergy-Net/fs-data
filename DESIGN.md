@@ -1,6 +1,6 @@
-# FreeSynergy Data - design (draft)
+# FreeSynergy Data - design
 
-Status: draft, no code. Everything here is a plan; what is not built says so.
+Status: slice T1 is a description-only data package (no program code, by design: rule 12). What is not built says so.
 
 ## Place in the model (ADR 0076)
 Information resources of the kind 'table / structured data'. Formulas are read from open engines (IronCalc was evaluated).
@@ -8,8 +8,8 @@ Information resources of the kind 'table / structured data'. Formulas are read f
 ## Standards
 OpenDocument Spreadsheet (`.ods`, ISO/IEC 26300); CSV/JSON import and export.
 
-## Facets
-To be decided with the first design (tables, forms, small databases).
+## Slice T1
+One window: the records of one kind as an editable table (forms description `forms/T-F1-table.toml`). The module `table` owns kinds and records (commands `record.list`, `record.add`, `record.edit`); the cell is the component `table_edit` (events `CellEdited`, `RowAddRequested`). A refusal is shown on the cell. Sample data is the module's kind "Books". Not yet: kind editor (T2), measure column, spreadsheets.
 
 ## Rules that apply to every FreeSynergy program
 - One program, one interface (ADR 0050); commands with `supported` (ADR 0066); capabilities (ADR 0068).
@@ -24,4 +24,4 @@ To be decided with the first design (tables, forms, small databases).
 ADR 0076; ADR 0073 (collaboration). All decisions: [fs-documentation](https://github.com/FreeSynergy/fs-documentation).
 
 ## Open
-Everything: first design round, interface (Cap'n Proto) and manifest, first frontend (pictures first).
+See `CHECKLIST.md`.
