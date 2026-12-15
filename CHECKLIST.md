@@ -11,3 +11,5 @@
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
 - [ ] Sample data: the module table ships "Books" (ten records); this program only points to it. Needs the module's branch merged
 - [ ] T2 (later): kind editor form (`table.kind.create`, `table.kind.field.add`); measure column after UN-2 is tagged
+- [ ] Edit window: the block `table-edit` (events CellEdited, RowAddRequested) and the action trigger words `cell-edited`, `row-add-requested` are not in the host contract (starter main 0.7.0, forms 0.9.0); until they are, the window is a read-only `grid` (16.12.2026). Put the two `[[action]]` blocks and `block = "table-edit"` back when C2 lands them (owner: forms, asked of C2)
+- [ ] Sample data in the window is the generator's rows for the type `Record` (columns named generically), not the module's "Books": a fixed source for `Record` of kind Books, or a run against the real module service, is needed to show Books (owner: forms)

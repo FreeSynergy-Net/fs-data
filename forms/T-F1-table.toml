@@ -1,7 +1,7 @@
-# forms description of the frontend "data-table": the records of ONE kind as an editable table (rows@1.0.0, scope kind); a cell edit saves through table.record.edit, "New row" adds a record.
+# forms description of the frontend "data-table": the records of ONE kind as a table (rows@1.0.0, scope kind), read-only until the block `table-edit` exists (then a cell edit saves through table.record.edit and the add-row line adds a record).
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-writers/forms/D-F1-list.toml (slice T1 of CUT-table-data).
 # Commands are the keys of the module table: table.record.list, table.record.add, table.record.edit, table.record.get. Words are text objects in texts/ (en, de).
-# UNVERIFIED against the real block catalog (not run yet): block "table-edit" (fs-components-fields table_edit) and its events CellEdited / RowAddRequested: cards in CHECKLIST.md.
+# Opened against the real host (starter main 0.7.0, forms 0.9.0) 16.12.2026 with the block `grid`; the edit block `table-edit` (events CellEdited / RowAddRequested, actions cell-edit / row-add with trigger words) is not in the contract yet: card in CHECKLIST.md.
 schema = 4
 kind = "frontend"
 id = "data-table"
@@ -51,7 +51,7 @@ navigation = "single"
 [[page.place]]
 elem = "block:table/main"
 at = "main"
-block = "table-edit"
+block = "grid"
 source = 1
 
 [[page.place]]
@@ -66,22 +66,6 @@ elem = "block:table/partial"
 at = "partial"
 block = "partial-notice"
 
-# A cell edit (event CellEdited: row, field, value, expect revision) saves one field; a refusal is shown on the cell (text key table.refusal.<problem>).
-[[action]]
-elem = "action:cell-edit"
-at = "block:table/main"
-trigger = "cell-edited"
-source = 1
-command = "table.record.edit"
-
-# The add-row line (event RowAddRequested) adds a record; the module fills defaults.
-[[action]]
-elem = "action:row-add"
-at = "block:table/main"
-trigger = "row-add-requested"
-source = 1
-command = "table.record.add"
-
 [[view]]
 elem = "view:table"
 view = "table"
@@ -95,4 +79,4 @@ anchor = { month = "2026-12", zone = "Europe/Berlin" }
 source = 1
 form = "rows@^1.0.0"
 type = "Record"
-kind = "Books"
+count = 10
