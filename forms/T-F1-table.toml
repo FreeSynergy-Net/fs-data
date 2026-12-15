@@ -80,3 +80,65 @@ source = 1
 form = "rows@^1.0.0"
 type = "Record"
 count = 10
+
+# Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
+
+[[message]]
+elem = "message:data-table-title/de"
+key = "data-table-title"
+lang = "de"
+text = "FreeSynergy Daten: Tabelle"
+
+[[message]]
+elem = "message:data-table-title/en"
+key = "data-table-title"
+lang = "en"
+text = "FreeSynergy Data: table"
+
+[[message]]
+elem = "message:menu-table/de"
+key = "menu-table"
+lang = "de"
+text = "Tabelle"
+
+[[message]]
+elem = "message:menu-table/en"
+key = "menu-table"
+lang = "en"
+text = "Table"
+
+[[message]]
+elem = "message:menu-new-row/de"
+key = "menu-new-row"
+lang = "de"
+text = "Neue Zeile"
+
+[[message]]
+elem = "message:menu-new-row/en"
+key = "menu-new-row"
+lang = "en"
+text = "New row"
+
+[[message]]
+elem = "message:data-empty-title/de"
+key = "data-empty-title"
+lang = "de"
+text = "Keine Datensaetze"
+
+[[message]]
+elem = "message:data-empty-title/en"
+key = "data-empty-title"
+lang = "en"
+text = "No records"
+
+[[message]]
+elem = "message:data-empty-text/de"
+key = "data-empty-text"
+lang = "de"
+text = "Lege eine Zeile an mit Tabelle, Neue Zeile."
+
+[[message]]
+elem = "message:data-empty-text/en"
+key = "data-empty-text"
+lang = "en"
+text = "Add a row with Table, New row."
