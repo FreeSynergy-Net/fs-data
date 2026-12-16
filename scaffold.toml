@@ -19,7 +19,7 @@ id = "0xc97feca4e5c42455"
 provides = []
 
 [ci]
-release = "e701f1c18eb55c68d5448cda6a2c41e3fbd703da"
+release = "99d3ae029baa22c18b3cda4dfa4ef7e51f455b17"
 
 # Art 1: the module table owns the person-defined kinds and their records (landed main of fs-module-table; until then branch unreviewed/t1-table-kind, rev 2ead5da).
 # Its sample kind "Books" (catalog/sample.toml) is the sample data of this program: defined once there, never copied here.
