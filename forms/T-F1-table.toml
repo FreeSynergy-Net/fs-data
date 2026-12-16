@@ -79,7 +79,7 @@ anchor = { month = "2026-12", zone = "Europe/Berlin" }
 source = 1
 form = "rows@^1.0.0"
 type = "Record"
-count = 10
+fixed = "table.books"
 
 # Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
 

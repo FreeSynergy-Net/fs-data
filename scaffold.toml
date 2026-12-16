@@ -5,12 +5,21 @@ schema = 2
 
 [program]
 name = "data"
-version = "0.0.1"
+version = "0.0.2"
+starter_min = "0.7.0"
 skeleton = "0.1.0"
 capability = "tables"
 categories = ["Office", "Database"]
 summary = { en = "Tables of your own kinds", de = "Tabellen eigener Arten" }
 description = { en = "Show the records of a kind as a table, change a value in its cell and add a row.", de = "Die Datensätze einer Art als Tabelle zeigen, einen Wert in seiner Zelle ändern und eine Zeile hinzufügen." }
+
+[contract]
+version = "0.1"
+id = "0xc97feca4e5c42455"
+provides = []
+
+[ci]
+release = "e701f1c18eb55c68d5448cda6a2c41e3fbd703da"
 
 # Art 1: the module table owns the person-defined kinds and their records (landed main of fs-module-table; until then branch unreviewed/t1-table-kind, rev 2ead5da).
 # Its sample kind "Books" (catalog/sample.toml) is the sample data of this program: defined once there, never copied here.
@@ -18,13 +27,6 @@ description = { en = "Show the records of a kind as a table, change a value in i
 name = "table"
 kind = "standard"
 version = "0.0.1"
-
-# The editable cell: module table_edit of fs-components-fields (fs-kernel-components, dev pin by git rev 677902b6d9c169852755fb0814a77bc639e78878,
-# branch unreviewed/components-070-r5). Events CellEdited, RowAddRequested; refusal text keys table.refusal.<problem>.
-[[module]]
-name = "table-edit"
-kind = "component"
-version = "0.7.0"
 
 [[type]]
 name = "Record"

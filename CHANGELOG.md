@@ -2,8 +2,11 @@
 
 Version = tag.
 
-## Unreleased
+## 0.0.2
 
+Working version, only lightly tested, may change. Needs fs-starter 0.7.0 or newer (forms 0.10.0).
+
+- The sample data of the window is the fixed source `table.books` (the ten Books of the module table), so the table shows real books with title, pages and weight.
 - The window opens against the starter main (0.7.0, forms 0.9.0): the table is the read-only block `grid`; the two edit actions are left out until the block `table-edit` exists; the `[sample]` wish no longer names a `kind` (the host refuses the word). Written with the help of Claude (Anthropic).
 
 ## 0.0.1

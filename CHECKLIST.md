@@ -9,8 +9,7 @@
 - [ ] Add `[contract]` and `[ci]` blocks of scaffold.toml once fs-module-table has its contract id and the CI pin is chosen
 - [ ] The program opens as the command `fs-data`: the starter must start `fs-forms-run` with this blueprint (owner: forms)
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
-- [ ] Sample data: the module table ships "Books" (ten records); this program only points to it. Needs the module's branch merged
+- [x] 16.12. Sample data: the window points to the fixed source `table.books` (the ten Books of the module table, forms 0.10.0); needs starter 0.7.0
 - [ ] T2 (later): kind editor form (`table.kind.create`, `table.kind.field.add`); measure column after UN-2 is tagged
 - [ ] Edit window: the block `table-edit` (events CellEdited, RowAddRequested) and the action trigger words `cell-edited`, `row-add-requested` are not in the host contract (starter main 0.7.0, forms 0.9.0); until they are, the window is a read-only `grid` (16.12.2026). Put the two `[[action]]` blocks and `block = "table-edit"` back when C2 lands them (owner: forms, asked of C2)
-- [ ] Sample data in the window is the generator's rows for the type `Record` (columns named generically), not the module's "Books": a fixed source for `Record` of kind Books, or a run against the real module service, is needed to show Books (owner: forms)
 - [ ] The `[[message]]` rows at the end of forms/T-F1-table.toml copy texts/*.mf2 so the window shows words, not keys (16.12.2026); delete them when the host reads the text objects of `texts/` (fs-tasks card, CUT-text-objects TX-reader; owner: forms). Also: the first column of the grid is headed "Person" (the grid's generic title column), not a field of the table (owner: forms/components)
