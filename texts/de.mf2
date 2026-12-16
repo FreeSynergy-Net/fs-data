@@ -5,3 +5,7 @@ menu-table = Tabelle
 menu-new-row = Neue Zeile
 data-empty-title = Keine Datensaetze
 data-empty-text = Lege eine Zeile an mit Tabelle, Neue Zeile.
+channel-label = Buch
+field-title = Titel
+field-pages = Seiten
+field-weight = Gewicht

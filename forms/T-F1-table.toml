@@ -142,3 +142,51 @@ elem = "message:data-empty-text/en"
 key = "data-empty-text"
 lang = "en"
 text = "Add a row with Table, New row."
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Buch"
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Book"
+
+[[message]]
+elem = "message:field-title/de"
+key = "field-title"
+lang = "de"
+text = "Titel"
+
+[[message]]
+elem = "message:field-title/en"
+key = "field-title"
+lang = "en"
+text = "Title"
+
+[[message]]
+elem = "message:field-pages/de"
+key = "field-pages"
+lang = "de"
+text = "Seiten"
+
+[[message]]
+elem = "message:field-pages/en"
+key = "field-pages"
+lang = "en"
+text = "Pages"
+
+[[message]]
+elem = "message:field-weight/de"
+key = "field-weight"
+lang = "de"
+text = "Gewicht"
+
+[[message]]
+elem = "message:field-weight/en"
+key = "field-weight"
+lang = "en"
+text = "Weight"
