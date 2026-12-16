@@ -66,6 +66,14 @@ elem = "block:table/partial"
 at = "partial"
 block = "partial-notice"
 
+# An empty list offers its first step (the command of the module; the host asks what the command needs).
+[[action]]
+elem = "action:create"
+at = "block:table/empty"
+trigger = "activate"
+source = 1
+command = "table.record.add"
+
 [[view]]
 elem = "view:table"
 view = "table"
