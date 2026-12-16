@@ -2,6 +2,12 @@
 
 Version = tag.
 
+## 0.0.4
+
+Working version, only lightly tested, may change.
+
+- Release prep: `[ci].release` and the callers use the tool main fad781c4; the generated files (`.gitattributes`, check and windows callers) are regenerated and the `packaging/` files (desktop entry, frontend metainfo, layout) are added by the blueprint. No change of behaviour. Checked only with sample data on the released fs-starter 0.7.0; not yet run against the installed module table. Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 ## 0.0.3
 
 Working version, only lightly tested, may change.

@@ -13,4 +13,4 @@ Dual licensed `MIT OR Apache-2.0`. Written with the help of an AI assistant (Cla
 
 ## State
 
-Slice T1: descriptions and texts only; not run against the host yet, not released (no tag). Open items: `CHECKLIST.md`. Design: [DESIGN.md](DESIGN.md).
+Version 0.0.4 (working version, only lightly tested, may change) needs `fs-starter` 0.7.0 or newer and the module `table` 0.0.1 or newer. It shows one read-only table window over the sample kind Books (a cell edit and the add-row line wait for the block `table-edit`). Checked only with sample data on the released fs-starter 0.7.0; not yet run against the installed module table. Opened with the command `fs-data`. Open items: `CHECKLIST.md`. Design: [DESIGN.md](DESIGN.md).

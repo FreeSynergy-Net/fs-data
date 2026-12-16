@@ -5,7 +5,7 @@ schema = 2
 
 [program]
 name = "data"
-version = "0.0.3"
+version = "0.0.4"
 starter_min = "0.7.0"
 skeleton = "0.1.0"
 capability = "tables"
@@ -19,7 +19,7 @@ id = "0xc97feca4e5c42455"
 provides = []
 
 [ci]
-release = "9ce464edef3127c592281d25581a072a8a55dad4"
+release = "fad781c450785426de89849b8bf147caaa6f0428"
 
 # Art 1: the module table owns the person-defined kinds and their records (landed main of fs-module-table; until then branch unreviewed/t1-table-kind, rev 2ead5da).
 # Its sample kind "Books" (catalog/sample.toml) is the sample data of this program: defined once there, never copied here.

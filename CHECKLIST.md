@@ -8,7 +8,7 @@
 - [ ] Capability `tables` in fs-kernel-interfaces `schema/capabilities.txt`; then check the key in scaffold.toml (owner: contracts)
 - [ ] Add `[contract]` and `[ci]` blocks of scaffold.toml once fs-module-table has its contract id and the CI pin is chosen
 - [ ] The program opens as the command `fs-data`: the starter must start `fs-forms-run` with this blueprint (owner: forms)
-- [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
+- [ ] Windows: the release caller builds the x86_64 MSI (data kind, `windows-targets: "x86_64"` set); confirm the smoke test starts it there (needs a tag run)
 - [x] 16.12. Sample data: the window points to the fixed source `table.books` (the ten Books of the module table, forms 0.10.0); needs starter 0.7.0
 - [ ] T2 (later): kind editor form (`table.kind.create`, `table.kind.field.add`); measure column after UN-2 is tagged
 - [ ] Edit window: the block `table-edit` (events CellEdited, RowAddRequested) and the action trigger words `cell-edited`, `row-add-requested` are not in the host contract (starter main 0.7.0, forms 0.9.0); until they are, the window is a read-only `grid` (16.12.2026). Put the two `[[action]]` blocks and `block = "table-edit"` back when C2 lands them (owner: forms, asked of C2)
