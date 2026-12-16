@@ -2,6 +2,12 @@
 
 Version = tag.
 
+## 0.0.3
+
+Working version, only lightly tested, may change.
+
+- Release fix: the callers and `[ci].release` use the tool sha 9ce464ed (all inner references of the release workflow now point to the catalog that knows the capability `tables` and the modules `survey` and `decision`); v0.0.2 produced no assets and is not used. No change of behaviour.
+
 ## 0.0.2
 
 Working version, only lightly tested, may change. Needs fs-starter 0.7.0 or newer (forms 0.10.0).
