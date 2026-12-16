@@ -11,7 +11,7 @@ skeleton = "0.1.0"
 capability = "tables"
 categories = ["Office", "Database"]
 summary = { en = "Tables of your own kinds", de = "Tabellen eigener Arten" }
-description = { en = "Show the records of a kind as a table, change a value in its cell and add a row.", de = "Die Datensätze einer Art als Tabelle zeigen, einen Wert in seiner Zelle ändern und eine Zeile hinzufügen." }
+description = { en = "Shows the records of a kind as a table. Today: the sample kind Books, read only.", de = "Zeigt die Datensätze einer Art als Tabelle. Heute: die Beispielart Books, nur lesen." }
 
 [contract]
 version = "0.1"

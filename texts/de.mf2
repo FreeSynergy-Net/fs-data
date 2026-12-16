@@ -1,10 +1,6 @@
 # Worte des Daten-Programms (Unicode MessageFormat 2), ein Eintrag je Schluessel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
-# Symbolnamen (freedesktop): list-add (Neue Zeile). Keine Symboldateien hier.
 data-table-title = FreeSynergy Daten: Tabelle
-menu-table = Tabelle
-menu-new-row = Neue Zeile
 data-empty-title = Keine Datensaetze
-data-empty-text = Lege eine Zeile an mit Tabelle, Neue Zeile.
 channel-label = Buch
 field-title = Titel
 field-pages = Seiten

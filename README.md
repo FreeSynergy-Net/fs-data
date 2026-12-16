@@ -3,7 +3,7 @@
 fs-data is a **data package**: it holds no program code. The records of a kind a person defines are served by the module `table` (repo `fs-module-table`); the editable table cell is the component `table_edit` of `fs-components-fields`. The program is the description of how to show them.
 
 - `scaffold.toml` - the blueprint: program `data`, capability `tables`, module `table`, component `table-edit`, type `Record`, one frontend.
-- `forms/` - T-F1: the records of one kind as a table; a cell edit saves one value, "New row" adds a record.
+- `forms/` - T-F1: the records of one kind as a table; read only today (the sample kind "Books").
 - `texts/` - words (en, de) as text objects.
 - Opens as `fs-data`. Sample data: the module `table` ships the kind "Books" (not copied here).
 

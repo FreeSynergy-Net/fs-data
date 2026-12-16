@@ -1,10 +1,6 @@
 # Words of the data program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
-# Icon names (freedesktop): list-add (New row). No icon files here.
 data-table-title = FreeSynergy Data: table
-menu-table = Table
-menu-new-row = New row
 data-empty-title = No records
-data-empty-text = Add a row with Table, New row.
 channel-label = Book
 field-title = Title
 field-pages = Pages
