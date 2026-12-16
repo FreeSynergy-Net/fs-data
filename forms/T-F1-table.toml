@@ -1,4 +1,4 @@
-# forms description of the frontend "data-table": the records of ONE kind as a table (rows@1.0.0, scope kind), read-only until the block `table-edit` exists (then a cell edit saves through table.record.edit and the add-row line adds a record).
+# forms description of the frontend "data-table": the records of ONE kind (scope = the kind name, here the sample kind "Books" of the module table) as a table (rows@1.0.0), read-only until the block `table-edit` exists (then a cell edit saves through table.record.edit and the add-row line adds a record).
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-writers/forms/D-F1-list.toml (slice T1 of CUT-table-data).
 # Commands are the keys of the module table: table.record.list, table.record.add, table.record.edit, table.record.get. Words are text objects in texts/ (en, de).
 # Opened against the real host (starter main 0.7.0, forms 0.9.0) 16.12.2026 with the block `grid`; the edit block `table-edit` (events CellEdited / RowAddRequested, actions cell-edit / row-add with trigger words) is not in the contract yet: card in CHECKLIST.md.
@@ -12,14 +12,14 @@ style = "default"
 
 [[requires]]
 elem = "requires:1"
-contract = "table@>=0.0.1, <0.1.0"
+contract = "table@>=0.1.0, <0.2.0"
 
 [[source]]
 elem = "source:1"
 n = 1
-contract = "table@>=0.0.1, <0.1.0"
+contract = "table@>=0.1.0, <0.2.0"
 type = "Record"
-scope = "kind"
+scope = "Books"
 
 [[menu]]
 elem = "menu:0"

@@ -2,6 +2,14 @@
 
 Version = tag.
 
+## 0.0.5
+
+Working version, only lightly tested, may change.
+
+- The window lists the records of the sample kind "Books" again: the form asks for the table contract 0.1 (the installed module table) and names the kind "Books" as its scope (it asked for contract 0.0 and the placeholder `kind`, so it showed no records).
+- The column head is a text object ("Book") instead of the host default "Person". The window shows the title column only; pages and weight are not shown yet.
+- Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 ## 0.0.4
 
 Working version, only lightly tested, may change.
