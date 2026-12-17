@@ -3,7 +3,7 @@
 format = 2
 name = "fs-data-layout"
 program = "data"
-version = "0.0.5"
+version = "0.0.6"
 host = "fs-forms-run"
 
 [[file]]

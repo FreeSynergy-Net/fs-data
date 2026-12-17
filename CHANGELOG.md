@@ -2,6 +2,13 @@
 
 Version = tag.
 
+## 0.0.6
+
+Working version, not tried, may change.
+
+- "Table, New row" adds a record, one input per column (needs fs-starter 0.13.0).
+- Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 ## 0.0.5
 
 Working version, only lightly tested, may change.
