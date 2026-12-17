@@ -1,6 +1,6 @@
-# forms description of the frontend "data-table": the records of ONE kind (scope = the kind name, here the sample kind "Books" of the module table) as a table (rows@1.0.0), read-only until the block `table-edit` exists (then a cell edit saves through table.record.edit).
+# forms description of the frontend "data-table": the records of ONE kind (scope = the kind name, here the sample kind "Books" of the module table) as a table (rows@1.0.0), read-only until the block `table-edit` exists (then a cell edit saves through table.record.edit and the add-row line adds a record).
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-writers/forms/D-F1-list.toml (slice T1 of CUT-table-data).
-# Commands are the keys of the module table: table.record.list, table.record.edit, table.record.get. Words are text objects in texts/ (en, de).
+# Commands are the keys of the module table: table.record.list, table.record.add, table.record.edit, table.record.get. Words are text objects in texts/ (en, de).
 # Opened against the real host (starter main 0.7.0, forms 0.9.0) 16.12.2026 with the block `grid`; the edit block `table-edit` (events CellEdited / RowAddRequested, actions cell-edit / row-add with trigger words) is not in the contract yet: card in CHECKLIST.md.
 schema = 4
 kind = "frontend"
@@ -26,6 +26,19 @@ elem = "menu:0"
 kind = "standard-program"
 
 [[menu]]
+elem = "menu:1"
+kind = "menu"
+label = "menu-table"
+
+[[menu.entries]]
+elem = "menu:1.0"
+kind = "command"
+label = "menu-new-row"
+source = 1
+command = "table.record.add"
+key = "ctrl+n"
+
+[[menu]]
 elem = "menu:9"
 kind = "standard-help"
 
@@ -46,6 +59,7 @@ elem = "block:table/empty"
 at = "empty"
 block = "empty-state"
 title = "data-empty-title"
+text = "data-empty-text"
 
 [[page.place]]
 elem = "block:table/partial"
@@ -82,6 +96,30 @@ lang = "en"
 text = "FreeSynergy Data: table"
 
 [[message]]
+elem = "message:menu-table/de"
+key = "menu-table"
+lang = "de"
+text = "Tabelle"
+
+[[message]]
+elem = "message:menu-table/en"
+key = "menu-table"
+lang = "en"
+text = "Table"
+
+[[message]]
+elem = "message:menu-new-row/de"
+key = "menu-new-row"
+lang = "de"
+text = "Neue Zeile"
+
+[[message]]
+elem = "message:menu-new-row/en"
+key = "menu-new-row"
+lang = "en"
+text = "New row"
+
+[[message]]
 elem = "message:data-empty-title/de"
 key = "data-empty-title"
 lang = "de"
@@ -92,6 +130,18 @@ elem = "message:data-empty-title/en"
 key = "data-empty-title"
 lang = "en"
 text = "No records"
+
+[[message]]
+elem = "message:data-empty-text/de"
+key = "data-empty-text"
+lang = "de"
+text = "Lege eine Zeile an mit Tabelle, Neue Zeile."
+
+[[message]]
+elem = "message:data-empty-text/en"
+key = "data-empty-text"
+lang = "en"
+text = "Add a row with Table, New row."
 
 [[message]]
 elem = "message:channel-label/de"
