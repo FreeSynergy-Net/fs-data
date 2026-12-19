@@ -5,13 +5,13 @@ schema = 2
 
 [program]
 name = "data"
-version = "0.0.6"
-starter_min = "0.13.0"
+version = "0.0.7"
+starter_min = "0.14.0"
 skeleton = "0.1.0"
 capability = "tables"
 categories = ["Office", "Database"]
 summary = { en = "Tables of your own kinds", de = "Tabellen eigener Arten" }
-description = { en = "Shows the records of a kind as a table. Today: the sample kind Books; adding a row is new and not tried yet.", de = "Zeigt die Datensätze einer Art als Tabelle. Heute: die Beispielart Books; Zeilen anlegen ist neu und noch nicht ausprobiert." }
+description = { en = "Shows the records of a kind as a table. Today: the sample kind Books; rows can be added, changed and deleted (new, not tried yet).", de = "Zeigt die Datensätze einer Art als Tabelle. Heute: die Beispielart Books; Zeilen lassen sich anlegen, ändern und löschen (neu, noch nicht ausprobiert)." }
 
 [contract]
 version = "0.1"

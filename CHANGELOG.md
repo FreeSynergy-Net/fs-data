@@ -2,6 +2,13 @@
 
 Version = tag.
 
+## 0.0.7
+
+Working version, not tried, may change.
+
+- "Table, Change row" and the row menu (change, delete with a question) use the module commands `table.record.edit` and `table.record.delete`; needs fs-starter 0.14.0.
+- Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 ## 0.0.6
 
 Working version, not tried, may change.

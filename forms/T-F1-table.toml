@@ -38,6 +38,14 @@ source = 1
 command = "table.record.add"
 key = "ctrl+n"
 
+[[menu.entries]]
+elem = "menu:1.1"
+kind = "command"
+label = "menu-change-row"
+source = 1
+command = "table.record.edit"
+on = "selected"
+
 [[menu]]
 elem = "menu:9"
 kind = "standard-help"
@@ -65,6 +73,21 @@ text = "data-empty-text"
 elem = "block:table/partial"
 at = "partial"
 block = "partial-notice"
+
+[[action]]
+elem = "action:change"
+at = "block:table/main"
+trigger = "menu"
+source = 1
+command = "table.record.edit"
+
+[[action]]
+elem = "action:delete"
+at = "block:table/main"
+trigger = "menu"
+source = 1
+command = "table.record.delete"
+confirm = "confirm"
 
 [[view]]
 elem = "view:table"
@@ -106,6 +129,18 @@ elem = "message:menu-table/en"
 key = "menu-table"
 lang = "en"
 text = "Table"
+
+[[message]]
+elem = "message:menu-change-row/de"
+key = "menu-change-row"
+lang = "de"
+text = "Zeile ändern"
+
+[[message]]
+elem = "message:menu-change-row/en"
+key = "menu-change-row"
+lang = "en"
+text = "Change row"
 
 [[message]]
 elem = "message:menu-new-row/de"
