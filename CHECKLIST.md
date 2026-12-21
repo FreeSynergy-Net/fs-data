@@ -47,3 +47,5 @@
 - [ ] 21.12. Table program with sample table Books · the program opens a sample table with ten records; cell edit saves through the module with a visible refusal; add row adds a record; no kind editor in the first slice
 - [ ] 21.12. Table rows are live objects, changes go through commands with undo and rights · Charts straight from the chart component; a form is the same table as an input view
 - [ ] 21.12. Use the Books sample data from the table module · Module ships ten Books records; this program only points to them, once the module branch is merged
+- [ ] 21.12. Books description on a branch · The books description sits on a branch; the data program main still has no books table. (started)
+- [ ] 21.12. Data program display fix · The display fix needs a tag, a repository line, one publish and a re-check on starter 0.11.0. (started)
