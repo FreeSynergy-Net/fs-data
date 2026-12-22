@@ -5,7 +5,7 @@
 - [ ] Host: a cell edit carries `expect` (revision) to `table.record.edit`; a stale revision is refused and shown on the cell (owner: contracts)
 - [ ] Refusal sentences for the text keys `table.refusal.<problem>` have one owner (the module table texts, defined once); today no file holds them (owner: contracts)
 - [ ] Single-record form `single-record@1.2.0` window for one record (needs `table.record.get`); not in T1-F1 yet
-- [ ] Capability `tables` in fs-kernel-interfaces `schema/capabilities.txt`; then check the key in scaffold.toml (owner: contracts)
+- [x] 22.12. Capability `tables` is already listed in fs-kernel-interfaces `crates/fs-interfaces/data/capabilities.txt` (line 219, status planned: the program topic of this program; `table` is the module topic of fs-module-table); scaffold.toml keeps `tables`. Making it `stable` when fs-data lands on main is a card at fs-kernel-interfaces (C6)
 - [ ] Add `[contract]` and `[ci]` blocks of scaffold.toml once fs-module-table has its contract id and the CI pin is chosen
 - [ ] The program opens as the command `fs-data`: the starter must start `fs-forms-run` with this blueprint (owner: forms)
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind, `windows-targets: "x86_64"` set); confirm the smoke test starts it there (needs a tag run)
@@ -26,7 +26,7 @@
 - [ ] 21.12. Data program requires after its entries land · The requirements list of the catalog waits for the data entries to land, then rebase
 - [ ] 21.12. Data release 0.0.2 and 0.0.3 · release-002 and release-003 need the caller pin and the workflow actions read permission; the tag runs were red with a stale inner pin, release 003 waits for the row and tag (started)
 - [ ] 21.12. Data style field change before the storage build · the data style moves to the shared style model (fs-lib-style) before the storage build
-- [ ] 21.12. Declare capability tables in the interfaces list · Add the capability to the interfaces schema, then check the key in scaffold.toml
+- [x] 22.12. Declare capability tables in the interfaces list · already listed (planned), see the line above
 - [ ] 21.12. Edit and delete refused without a revision · when the menu sends no expected revision, both edit and delete are refused; the menu route must send one
 - [ ] 21.12. Give refusal texts one owner · Texts table.refusal.<problem> are defined once in the table module; no file holds them today
 - [ ] 21.12. Grid shows only the title column · The grid shows only the title column because the starter drops values with no mapped column
