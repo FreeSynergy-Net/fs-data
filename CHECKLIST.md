@@ -1,5 +1,8 @@
 # Checklist fs-data
 
+- [ ] 23.12. Doubled first column (picture 23.12.: "Buch" and "Titel" both show the title): NOT fixable in this form, the layout has no column or hide key (views take only `order`); the host shows the record's name column AND every field. Card for the forms host (C6): a column equal to the row name is shown once. The Books kind of the module table (catalog/sample.toml) declares no row name; if another program shows the same doubling the host rule is the fix, else the kind names its row name field. Advisor4 23.12.
+- [ ] 23.12. A measure shows raw (`450 ucum:g`, `1.2 ucum:kg`): the measure must show itself through the unit table with the locale number format (rule: every value is an object). Host/component card for C6 and C14 with the picture; not worked around in the form.
+- [ ] 23.12. Edit and add are NOT written here: the shared workflows `object-update-direct.yaml` and `object-create-direct.yaml` of fs-module-workflow are referenced by name once the host starts a workflow from a component; if the cell edit needs `expect` (stale revision refused on the cell) extend THAT shared workflow (card to its owner), never a copy in this program (Advisor4 23.12.).
 - [ ] Check T-F1 against the real block catalog (block `table-edit`, forms `rows@1.0.0` scope kind, `single-record@1.2.0`) and run `fs-starter --sample-data --picture` (owner: forms)
 - [ ] Block `table-edit` (fs-components-fields `table_edit`, rev 677902b6, branch components-070-r5) registered in the block catalog; triggers `cell-edited` and `row-add-requested` mapped to `table.record.edit` / `record.add` (owner: components, forms)
 - [ ] Host: a cell edit carries `expect` (revision) to `table.record.edit`; a stale revision is refused and shown on the cell (owner: contracts)
